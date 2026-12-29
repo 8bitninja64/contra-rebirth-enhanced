@@ -1,5 +1,7 @@
 # Contra ReBirth - native recompilation
 
+[**Join 8bitninja64 on Discord**](https://discord.gg/sQuA4pDQE3)
+
 A static recompilation of **Contra ReBirth** (WiiWare, NTSC-U, title `WKTE`) to native code. The
 game's PowerPC executable is translated to C++ and runs on Windows (and Linux) with a small runtime
 that replaces the Wii hardware, IOS and the DSP. The game logic, Nintendo SDK and NW4R sound library
